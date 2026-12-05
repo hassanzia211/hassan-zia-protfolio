@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100d1d">
+    <meta name="description" content="Explore the projects and background of Hassan Zia, a software engineering student at Air University, in an interactive 3D portfolio.">
+    <link rel="icon" type="image/png" href="%BASE_URL%favicon.png">
+    <title>Hassan Zia — Software Engineering Portfolio</title>
+  </head>
+  <body>
+    <main class="experience" id="home">
+      <div class="world" id="world" aria-hidden="true"></div>
+      <div class="world-grid" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="brand" href="#home" aria-label="Hassan Zia home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          HZ<span class="brand-period">.</span>
+        </a>
+        <nav class="site-nav" aria-label="Portfolio">
+          <button data-section="about">About</button>
+          <button data-section="work">Projects</button>
+          <button data-section="contact">Contact</button>
+        </nav>
+        <button class="sound utility" id="sound" type="button" aria-pressed="false" aria-label="Toggle sound">
+          <span class="sound-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span id="sound-state">Sound off</span>
+        </button>
+      </header>
+
+      <section class="intro" aria-label="Introduction">
+        <div class="eyebrow"><i></i> SOFTWARE ENGINEERING STUDENT</div>
+        <h1>Hassan<br><em>Zia.</em></h1>
+        <p>I study software engineering at Air University.<br>Get to know me or explore my projects by rover.</p>
+        <div class="intro-actions">
+          <button class="primary" data-section="about" type="button">About me</button>
+          <button class="secondary" id="start" type="button">Drive the rover</button>
+        </div>
+      </section>
+
+      <aside class="coordinates" aria-label="Current world">
+        <span>WORLD 01 <b>✦</b></span>
+        <small>THE OUTPOST</small>
+      </aside>
+
+      <div class="station-labels" id="station-labels" hidden>
+        <button class="station" data-section="work"><small>01</small> Projects <b class="arrow" aria-hidden="true"></b></button>
+        <button class="station" data-section="about"><small>02</small> About <b class="arrow" aria-hidden="true"></b></button>
+        <button class="station" data-section="contact"><small>03</small> Contact <b class="arrow" aria-hidden="true"></b></button>
+      </div>
+
+      <div class="zone-prompt" id="zone-prompt" hidden>
+        <button class="utility" id="zone-open" type="button"></button>
+      </div>
+      <div class="touch-controls" id="touch-controls" hidden aria-label="Driving controls">
+        <button data-drive="ArrowLeft" aria-label="Steer left">←</button>
+        <button data-drive="ArrowRight" aria-label="Steer right">→</button>
+        <button data-drive="ArrowDown" aria-label="Reverse">↓</button>
+        <button data-drive="ArrowUp" aria-label="Accelerate">↑</button>
+      </div>
+      <p class="fallback" id="fallback" hidden>All portfolio sections are available from the navigation.</p>
+
+      <footer class="hud">
+        <div class="hud-status"><i></i> <span id="status">ROVER STANDING BY</span></div>
+        <div class="drive-help"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span class="help-or">/</span><span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></span><span class="help-label">TO DRIVE</span></div>
+        <button class="reset utility" id="reset" type="button" aria-label="Reset rover"><span aria-hidden="true">⟲</span> Reset</button>
+      </footer>
+    </main>
+
+    <dialog class="panel" id="panel" aria-labelledby="panel-title">
+      <div class="panel-inner">
+        <button class="utility close" id="close" aria-label="Close section" type="button">×</button>
+        <div class="eyebrow" id="panel-kicker"></div>
+        <h2 id="panel-title"></h2>
+        <div id="panel-content"></div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
