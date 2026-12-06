@@ -46,11 +46,29 @@ function showSection(id) {
   for (const paragraph of section.paragraphs ?? [section.description]) content.append(element('p', paragraph));
 
   if (section.projects) {
+    const filters = element('div', '', 'project-filters');
+    filters.setAttribute('role', 'group');
+    filters.setAttribute('aria-label', 'Filter projects');
+    const groups = [...new Set(section.projects.map(project => project.group))];
     const list = element('div', '', 'projects');
+    for (const group of ['All', ...groups]) {
+      const filter = element('button', group, 'demo-button');
+      filter.type = 'button';
+      filter.setAttribute('aria-pressed', String(group === 'All'));
+      filter.addEventListener('click', () => {
+        for (const button of filters.children) button.setAttribute('aria-pressed', String(button === filter));
+        for (const card of list.children) {
+          card.hidden = group !== 'All' && card.dataset.group !== group;
+          if (card.hidden) card.open = false;
+        }
+      });
+      filters.append(filter);
+    }
     for (const project of section.projects) {
       const card = element('details', '', 'project');
       card.name = 'selected-projects';
       card.dataset.project = project.demo ?? '';
+      card.dataset.group = project.group;
       const summary = element('summary');
       const icon = element('span', project.icon, 'project-icon');
       icon.style.setProperty('--project-color', project.color);
@@ -72,7 +90,7 @@ function showSection(id) {
       }
       list.append(card);
     }
-    content.append(list);
+    content.append(filters, list);
   }
   if (section.background) {
     const background = element('div', '', 'background');

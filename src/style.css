@@ -407,3 +407,8 @@ kbd {
   .intro-actions { gap: 7px; }
   .secondary { padding: 9px 10px; }
 }
+
+.project-filters { display: flex; flex-wrap: wrap; gap: 7px; margin: 21px 0 0; }
+.project-filters + .projects { margin-top: 14px; }
+.project-filters .demo-button { min-height: 36px; }
+.project-filters .demo-button[aria-pressed="true"] { background: var(--purple); border-color: var(--purple); color: #23182e; }
