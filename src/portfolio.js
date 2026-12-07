@@ -30,7 +30,7 @@ export const portfolio = {
         category: 'Collaborative website · Custom software and AI engineering',
         icon: '▦',
         color: '#c8adf3',
-        description: 'My friend and I built the CodeBuilders website. It introduces the team’s custom software development and AI engineering services.',
+        description: 'I co-founded CodeBuilders with a friend, and we built the website together. It introduces our custom software development and AI engineering services.',
         link: { label: 'Visit CodeBuilders', url: 'https://codebuilders.tech/' },
       },
       {
@@ -118,8 +118,16 @@ export const portfolio = {
         text: 'Project Management · Coursera',
       },
       {
-        title: 'Experience',
-        text: 'Managed sales, inventory, and supplier coordination at a confectionery shop. I also create quiz-based educational content for TikTok.',
+        title: 'Co-founder · CodeBuilders.tech',
+        text: 'I co-founded CodeBuilders and helped build its website.',
+      },
+      {
+        title: 'Internship · Metaklouds',
+        text: 'I completed a three-month internship at Metaklouds.',
+      },
+      {
+        title: 'Educational content',
+        text: 'I create quiz-based educational content for TikTok.',
       },
     ],
     skills: ['C++', 'Java', 'C#', 'SQL', 'MySQL', 'Data structures', 'OOP', 'Algorithm optimization', 'Complexity analysis', 'GitHub', 'n8n', 'Flutter', 'React', 'Python', 'Canva'],
@@ -127,10 +135,11 @@ export const portfolio = {
   contact: {
     kicker: '03 / THE TRANSMITTER',
     title: 'Let’s connect.',
-    description: 'I’m interested in software engineering internships and opportunities to work on application development. Reach out on LinkedIn.',
-    link: {
-      label: 'Connect on LinkedIn',
-      url: 'https://www.linkedin.com/in/hassan-zia-3731b4348/',
-    },
+    description: 'I’m open to software engineering internships and collaborations in application development and automation.',
+    links: [
+      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/hassan-zia-3731b4348/' },
+      { label: 'GitHub', url: 'https://github.com/hassanzia211' },
+      { label: 'Email me', url: 'mailto:hassanzia.dev@gmail.com' },
+    ],
   },
 };

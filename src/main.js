@@ -106,10 +106,14 @@ function showSection(id) {
     for (const skill of section.skills) tags.append(element('li', skill));
     content.append(tags);
   }
-  if (section.link) {
-    const link = element('a', section.link.label, 'primary contact-link');
-    link.href = section.link.url;
-    content.append(link);
+  if (section.links) {
+    const links = element('div', '', 'contact-links');
+    for (const contact of section.links) {
+      const link = element('a', contact.label, 'primary contact-link');
+      link.href = contact.url;
+      links.append(link);
+    }
+    content.append(links);
   }
   if (id === 'about') {
     const projects = element('button', 'Explore my projects', 'primary');

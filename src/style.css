@@ -268,7 +268,8 @@ kbd {
 .background p { margin: 0; font-size: 14px; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 24px 0; }
 .tags li { padding: 6px 9px; background: #281d36; border: 1px solid #433653; color: var(--purple); border-radius: 4px; font: 11px var(--mono); }
-.contact-link { text-decoration: none; margin-top: 14px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.contact-link { text-decoration: none; }
 
 @media (max-width: 900px) {
   .experience { --gutter: 32px; }
